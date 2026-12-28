@@ -1,0 +1,15 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.tar
+*.tar.gz
+*.png
+*.mp4
+*.mkv
+*.blend
+*.blend1
+.env
+*.log
+out/
